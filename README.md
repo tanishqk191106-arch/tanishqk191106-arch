@@ -1,6 +1,6 @@
 # Hi, I'm Tanishq Kumar
 
-Aspiring Data Analyst | BBA student at IGNOU | Looking for a data analytics internship
+Aspiring Data Analyst | BBA student | Looking for a data analytics internship
 
 ## Skills
 Python (pandas, NumPy, Matplotlib) | SQL | Excel | Google Looker Studio | Power BI (learning) | Generative AI tools | HTML, CSS
