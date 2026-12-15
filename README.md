@@ -22,6 +22,12 @@ IBM Data Analyst Professional Certificate | IBM Python | IBM SQL | IBM MS Excel 
 ## Connect
 [LinkedIn](https://www.linkedin.com/in/tanishq-kumar-60251b428)
 
+
+CAT aspirant / MBA aspirant ( CAT 2028 / GMAT 2029 )
+Youtuber with 17K subscriber
+
+
+
 <!--
 **tanishqk191106-arch/tanishqk191106-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
